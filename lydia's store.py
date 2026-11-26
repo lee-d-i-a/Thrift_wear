@@ -5,8 +5,7 @@ unit_price =  2500
 item_purchased = 12
 quantity_available = 225
 delivery_fee = 3500
-payment_confirmation = "recceived"
-
+payment_confirmation = "Payment has been confirmed. Thank you for your purchase!"
 
 sub_total = unit_price * item_purchased + delivery_fee
 grand_total = sub_total + delivery_fee
